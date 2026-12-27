@@ -1,16 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff4d79'><path d='M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z'/></svg>" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cute Pink Calculator 💖</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-  </head>
-  <body class="bg-pinkTheme-bg font-cute min-h-screen flex items-center justify-center p-4">
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Too Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>✨ Too Do List ✨</h1>
+            <p>Organize your day with a touch of pink</p>
+        </header>
+
+        <main class="app-main">
+            <section class="task-input-section">
+                <form id="task-form">
+                    <div class="input-group">
+                        <input type="text" id="task-title" placeholder="What needs to be done?" required autocomplete="off">
+                        <input type="date" id="task-date" required>
+                        <button type="submit" id="add-btn">Add Task</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="task-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </section>
+
+            <section class="task-list-section">
+                <ul id="task-list"></ul>
+                <div id="empty-state" class="empty-state hidden">
+                    <p>No tasks found. Time to relax or add a new goal! 🌸</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; 2023 Too Do List App</p>
+        </footer>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
 </html>
