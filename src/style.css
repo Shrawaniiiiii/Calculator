@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #fff0f5;
+}
+
+.cute-shadow {
+  box-shadow: 0 10px 25px -5px rgba(255, 182, 193, 0.4), 0 8px 10px -6px rgba(255, 182, 193, 0.3);
+}
+
+.btn-press {
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.btn-press:active {
+  transform: scale(0.95);
+}
